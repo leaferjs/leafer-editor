@@ -38,7 +38,6 @@
     "leafer-ui": "2.3.6",
     "@leafer-ui/draw": "2.3.6",
     "@leafer-ui/core": "2.3.6",
-    "@leafer-editor/web": "2.3.6",
     "@leafer-in/editor": "2.3.6",
     "@leafer-in/viewport": "2.3.6",
     "@leafer-in/view": "2.3.6",
@@ -52,5 +51,8 @@
     "@leafer-in/html": "2.3.6",
     "@leafer-in/scale-fixed": "2.3.6",
     "@leafer-in/interface": "2.3.6"
+  },
+  "_dependencies": {
+    "@leafer-editor/web": "2.3.6"
   }
 }

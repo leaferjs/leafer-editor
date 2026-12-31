@@ -32,7 +32,6 @@
     "@leafer-ui/miniapp": "2.3.6",
     "@leafer-ui/draw": "2.3.6",
     "@leafer-ui/core": "2.3.6",
-    "@leafer-editor/partner": "2.3.6",
     "@leafer-in/editor": "2.3.6",
     "@leafer-in/viewport": "2.3.6",
     "@leafer-in/view": "2.3.6",
@@ -43,5 +42,8 @@
     "@leafer-in/resize": "2.3.6",
     "@leafer-in/color": "2.3.6",
     "@leafer-in/interface": "2.3.6"
+  },
+  "_dependencies": {
+    "@leafer-editor/partner": "2.3.6"
   }
 }

@@ -1,6 +1,7 @@
 {
   "name": "@leafer-editor/partner",
   "version": "2.3.6",
+  "private": true,
   "description": "@leafer-editor/partner",
   "author": "Chao (Leafer) Wan",
   "license": "MIT",
