@@ -1,6 +1,6 @@
 {
   "name": "@leafer-editor/partner",
-  "version": "2.3.6",
+  "version": "2.4.0",
   "private": true,
   "description": "@leafer-editor/partner",
   "author": "Chao (Leafer) Wan",
@@ -19,16 +19,16 @@
     "leaferjs"
   ],
   "dependencies": {
-    "@leafer-in/editor": "2.3.6",
-    "@leafer-in/viewport": "2.3.6",
-    "@leafer-in/view": "2.3.6",
-    "@leafer-in/scroll": "2.3.6",
-    "@leafer-in/arrow": "2.3.6",
-    "@leafer-in/find": "2.3.6",
-    "@leafer-in/export": "2.3.6",
-    "@leafer-in/resize": "2.3.6",
-    "@leafer-in/color": "2.3.6",
-    "@leafer-in/scale-fixed": "2.3.6"
+    "@leafer-in/editor": "2.4.0",
+    "@leafer-in/viewport": "2.4.0",
+    "@leafer-in/view": "2.4.0",
+    "@leafer-in/scroll": "2.4.0",
+    "@leafer-in/arrow": "2.4.0",
+    "@leafer-in/find": "2.4.0",
+    "@leafer-in/export": "2.4.0",
+    "@leafer-in/resize": "2.4.0",
+    "@leafer-in/color": "2.4.0",
+    "@leafer-in/scale-fixed": "2.4.0"
   }
 }
 
